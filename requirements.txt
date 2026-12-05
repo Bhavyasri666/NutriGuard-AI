@@ -1,0 +1,12 @@
+
+streamlit
+google-genai
+python-dotenv
+pillow
+pydantic
+pandas
+gTTS
+numpy
+opencv-python-headless
+pytesseract
+bcrypt
