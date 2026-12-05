@@ -75,31 +75,21 @@ The application also includes a BMI Calculator and an AI Food Assistant to provi
 
 The main interface of NutriGuard AI, where users can sign in or create an account to access the application.
 
-![NutriGuard AI Main Dashboard](screenshots/main-dashboard.jpg)
-
 ### 2. Dashboard – After Sign In
 
 The application dashboard displayed after successful login, providing access to various food safety and personalized nutrition features.
-
-![NutriGuard AI Dashboard](screenshots/dashboard.jpg)
 
 ### 3. AI-Powered Food Label Scanner
 
 Upload a packaged food label to extract ingredient information and view AI-powered food analysis and potential allergen alerts.
 
-![NutriGuard AI Food Label Scanner](screenshots/food-scanner.jpg)
-
 ### 4. AI Food Assistant
 
 Interact with the AI-powered food assistant to ask food and nutrition-related questions and receive helpful responses.
 
-![NutriGuard AI Food Assistant](screenshots/ai-assistant.jpg)
-
 ### 5. BMI Calculator
 
 Calculate Body Mass Index (BMI) and view the result with its corresponding category.
-
-![NutriGuard AI BMI Calculator](screenshots/bmi-calculator.jpg)
 
 ---
 
