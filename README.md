@@ -219,8 +219,11 @@ NutriGuard AI is an educational and informational application. Its AI-generated 
 
 **Developed Using:** Python, Streamlit & Google Gemini AI
 
-**GitHub Repository:**  
+**💻GitHub Repository:**
 https://github.com/Bhavyasri666/NutriGuard-AI
+
+**🚀 Live Demo:**
+https://nutriguard-ai-vz3iyhyvbnihv4wqcmtykj.streamlit.app/
 
 ---
 
