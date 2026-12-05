@@ -7,6 +7,10 @@ Built using Python, Streamlit, and Google Gemini AI, the application combines AI
 
 ---
 
+**Key Highlight:** BMI-based personalized food guidance integrated with AI-powered food label analysis and an interactive bilingual(English+Telugu)voice assistant.
+
+---
+
 ## 📌 Project Overview
 
 Understanding food labels and identifying potentially harmful ingredients can be challenging. NutriGuard AI simplifies this process by allowing users to upload food label images and receive AI-powered ingredient analysis, allergen alerts, and personalized recommendations.
