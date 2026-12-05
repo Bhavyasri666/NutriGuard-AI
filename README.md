@@ -224,4 +224,4 @@ https://github.com/Bhavyasri666/NutriGuard-AI
 
 ---
 
-### Made with ❤️ using Python and Generative AI
+### Built with Python, Streamlit, and Google Gemini
